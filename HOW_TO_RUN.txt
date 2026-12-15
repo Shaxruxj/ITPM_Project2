@@ -1,0 +1,41 @@
+================================================================================
+IT PROJECT MANAGEMENT: MINI PROJECT 2 (TOPIC 3)
+UZBEKISTAN INBOUND TOURISM & REGIONAL HOSPITALITY ANALYTICS (2014-2025)
+HOW TO RUN (ONE-CLICK WINDOWS & MANUAL EXECUTION)
+================================================================================
+
+1. FASTEST WAY ON WINDOWS (NO INSTALLATION NEEDED!)
+--------------------------------------------------------------------------------
+Step 1: Unzip ITPM_MiniProject2_Uzbekistan_Tourism.zip completely.
+Step 2: Double-click  RUN_WINDOWS.bat  inside the extracted folder.
+        - It runs Python automatically (works even without numpy/pandas/matplotlib!).
+        - Prints the full analytics summary in the terminal.
+        - Automatically opens results\dashboard.html in your web browser.
+
+2. RUNNING FROM TERMINAL / VS CODE
+--------------------------------------------------------------------------------
+  python src/uzbekistan_tourism_analytics.py
+  (or on Windows:  py src\uzbekistan_tourism_analytics.py)
+
+  Optional (only if you want to regenerate PNG charts from scratch):
+  python -m pip install -r requirements.txt
+
+3. PACKAGE CONTENTS
+--------------------------------------------------------------------------------
+  RUN_WINDOWS.bat                                  1-click Windows launcher
+  HOW_TO_RUN.txt                                   This guide
+  requirements.txt                                 Optional scientific libraries
+  Uzbekistan_Tourism_Research_Report_5pages.docx   5-page, 12pt MS Word report
+  Uzbekistan_Tourism_Analytics_5min.pptx           5-minute PowerPoint deck
+  src/uzbekistan_tourism_analytics.py              Zero-error dual-mode script
+  data/*.csv                                       Official SIAT/Stat.uz datasets
+  charts/*.png                                     4 high-res Matplotlib charts
+  results/analytics_summary.json                   Auto-generated model metrics
+  results/dashboard.html                           Interactive HTML dashboard
+
+4. BEFORE FINAL SUBMISSION (DECEMBER 14 DEADLINE)
+--------------------------------------------------------------------------------
+[ ] Replace [Team Name] and [Member 1..4] on Page 1 of the Word report.
+[ ] Review speaker notes in Uzbekistan_Tourism_Analytics_5min.pptx.
+[ ] Submit both DOCX + PPTX and keep this folder ready for live demo.
+================================================================================

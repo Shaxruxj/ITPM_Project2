@@ -1,0 +1,190 @@
+{
+  "execution_mode": "pandas_numpy_matplotlib",
+  "inbound_summary": {
+    "total_2014_K": 1862.0,
+    "total_2019_K": 6748.5,
+    "total_2020_K": 1504.1,
+    "total_2024_K": 7957.2,
+    "total_2025_K": 11679.6,
+    "multiple_2014_2025": 6.27,
+    "cagr_2014_2025_pct": 18.17,
+    "covid_drop_2020_pct": -77.71,
+    "vs_2019_in_2025_pct": 73.07,
+    "yoy_2024_2025_pct": 46.78,
+    "leisure_2025_K": 1922.1,
+    "leisure_share_2025_pct": 16.46,
+    "business_2024_K": 338.5,
+    "business_2025_K": 1321.5,
+    "business_yoy_2025_pct": 290.4,
+    "business_share_2025_pct": 11.31,
+    "relatives_share_2019_pct": 81.81,
+    "relatives_share_2025_pct": 67.33,
+    "post_covid_ols_slope_K_per_yr": 2232.1,
+    "post_covid_ols_r2": 0.9627,
+    "forecast_2026_2028_M": {
+      "2026": 13.37,
+      "2027": 15.6,
+      "2028": 17.84
+    }
+  },
+  "regional_hospitality_summary": {
+    "national_hosp_2016_B_UZS": 26848.7,
+    "national_hosp_2025_B_UZS": 228093.2,
+    "national_hosp_multiple": 8.5,
+    "national_hosp_cagr_pct": 26.84,
+    "top_region_2025": "Tashkent city",
+    "top_val_2025_B_UZS": 39314.5,
+    "top_share_2025_pct": 17.24,
+    "second_region_2025": "Samarkand region",
+    "second_val_2025_B_UZS": 26197.6,
+    "fastest_cagr_region": "Samarkand region",
+    "fastest_cagr_pct": 38.87,
+    "samarkand_multiple": 19.21,
+    "samarkand_cagr_pct": 38.87,
+    "corr_inbound_vs_hosp_2016_2025": 0.8304,
+    "corr_inbound_vs_hosp_2020_2025": 0.9877,
+    "tiers": {
+      "Tier 1: Premier Hub": [
+        "Namangan region",
+        "Samarkand region",
+        "Tashkent city"
+      ],
+      "Tier 2: High-Growth Heritage & Valley": [
+        "Republic of Karakalpakstan",
+        "Andijan region",
+        "Bukhara region",
+        "Jizzakh region",
+        "Kashkadarya region",
+        "Surkhandarya region",
+        "Syrdarya region",
+        "Tashkent region",
+        "Fergana region"
+      ],
+      "Tier 3: Emerging Regions": [
+        "Navoi region",
+        "Khorezm region"
+      ]
+    }
+  },
+  "regional_ranking_2025": [
+    {
+      "Region": "Tashkent city",
+      "2016": 3070.8,
+      "2025": 39314.5,
+      "CAGR_2016_2025_Pct": 32.75,
+      "Share_2025_Pct": 17.24,
+      "Hospitality_Tier": "Tier 1: Premier Hub"
+    },
+    {
+      "Region": "Samarkand region",
+      "2016": 1363.7,
+      "2025": 26197.6,
+      "CAGR_2016_2025_Pct": 38.87,
+      "Share_2025_Pct": 11.49,
+      "Hospitality_Tier": "Tier 1: Premier Hub"
+    },
+    {
+      "Region": "Namangan region",
+      "2016": 2013.5,
+      "2025": 23293.9,
+      "CAGR_2016_2025_Pct": 31.26,
+      "Share_2025_Pct": 10.21,
+      "Hospitality_Tier": "Tier 1: Premier Hub"
+    },
+    {
+      "Region": "Fergana region",
+      "2016": 3064.2,
+      "2025": 22769.3,
+      "CAGR_2016_2025_Pct": 24.96,
+      "Share_2025_Pct": 9.98,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Kashkadarya region",
+      "2016": 3215.6,
+      "2025": 20050.7,
+      "CAGR_2016_2025_Pct": 22.55,
+      "Share_2025_Pct": 8.79,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Tashkent region",
+      "2016": 2671.4,
+      "2025": 16599.0,
+      "CAGR_2016_2025_Pct": 22.5,
+      "Share_2025_Pct": 7.28,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Andijan region",
+      "2016": 2284.9,
+      "2025": 15289.1,
+      "CAGR_2016_2025_Pct": 23.52,
+      "Share_2025_Pct": 6.7,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Khorezm region",
+      "2016": 1096.1,
+      "2025": 12745.4,
+      "CAGR_2016_2025_Pct": 31.34,
+      "Share_2025_Pct": 5.59,
+      "Hospitality_Tier": "Tier 3: Emerging Regions"
+    },
+    {
+      "Region": "Republic of Karakalpakstan",
+      "2016": 2423.4,
+      "2025": 12457.5,
+      "CAGR_2016_2025_Pct": 19.95,
+      "Share_2025_Pct": 5.46,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Bukhara region",
+      "2016": 2191.6,
+      "2025": 11520.2,
+      "CAGR_2016_2025_Pct": 20.25,
+      "Share_2025_Pct": 5.05,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Surkhandarya region",
+      "2016": 1502.6,
+      "2025": 9709.9,
+      "CAGR_2016_2025_Pct": 23.04,
+      "Share_2025_Pct": 4.26,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Jizzakh region",
+      "2016": 933.8,
+      "2025": 6905.9,
+      "CAGR_2016_2025_Pct": 24.9,
+      "Share_2025_Pct": 3.03,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    },
+    {
+      "Region": "Navoi region",
+      "2016": 438.7,
+      "2025": 6873.8,
+      "CAGR_2016_2025_Pct": 35.76,
+      "Share_2025_Pct": 3.01,
+      "Hospitality_Tier": "Tier 3: Emerging Regions"
+    },
+    {
+      "Region": "Syrdarya region",
+      "2016": 578.4,
+      "2025": 4366.4,
+      "CAGR_2016_2025_Pct": 25.18,
+      "Share_2025_Pct": 1.91,
+      "Hospitality_Tier": "Tier 2: High-Growth Heritage & Valley"
+    }
+  ],
+  "charts": [
+    "/working_dir/c_58f4bdfdf95eb173/artifacts/file_generation/ttl=63d/intermediate/ITPM_MiniProject2_Uzbekistan_Tourism/charts/chart1_inbound_forecast.png",
+    "/working_dir/c_58f4bdfdf95eb173/artifacts/file_generation/ttl=63d/intermediate/ITPM_MiniProject2_Uzbekistan_Tourism/charts/chart2_purpose_composition.png",
+    "/working_dir/c_58f4bdfdf95eb173/artifacts/file_generation/ttl=63d/intermediate/ITPM_MiniProject2_Uzbekistan_Tourism/charts/chart3_regional_hospitality_2025.png",
+    "/working_dir/c_58f4bdfdf95eb173/artifacts/file_generation/ttl=63d/intermediate/ITPM_MiniProject2_Uzbekistan_Tourism/charts/chart4_source_markets_2026.png"
+  ],
+  "dashboard_html": "/working_dir/c_58f4bdfdf95eb173/artifacts/file_generation/ttl=63d/intermediate/ITPM_MiniProject2_Uzbekistan_Tourism/results/dashboard.html"
+}
